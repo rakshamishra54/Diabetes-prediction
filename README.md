@@ -3,13 +3,10 @@
 
 ## About The Problem
 Diabetes is one of the fastest-growing chronic diseases globally, affecting over 
-537 million adults as of 2021 — a number projected to rise to 783 million by 2045. 
+537 million adults as of 2021; a number projected to rise to 783 million by 2045. 
 In India alone, over 77 million people are currently diagnosed with Type 2 diabetes, 
-making it the diabetes capital of the world. Early detection is critical because 
-diabetes caught in its early stages can be managed effectively, preventing severe 
-complications like kidney failure, blindness, and cardiovascular disease.
-
-Machine learning offers a powerful solution — by analyzing patterns in routine 
+making it the diabetes capital of the world. 
+Machine learning offers a powerful solution ;by analyzing patterns in routine 
 medical measurements, models can flag high-risk patients early, enabling doctors 
 to intervene before the disease fully develops.
 
